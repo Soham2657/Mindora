@@ -1,12 +1,55 @@
-# React + Vite
+A role-based web application designed to support students, counsellors, and administrators in managing mental health and wellness.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Features
+👩‍🎓 Student
 
-Currently, two official plugins are available:
+🤖 AI Chatbox → get instant coping strategies & FAQs
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+📅 Book Appointments → confidential counselling requests
 
-## Expanding the ESLint configuration
+📚 Resource Hub → articles, guides, videos, and relaxation audios
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+💬 Peer Forum → anonymous posts & replies
+
+
+🧑‍⚕️ Counsellor
+
+📅 View & Manage Appointments from students
+
+📝 Add / Update Wellness Resources in the hub
+
+🚨 View Alerts when AI flags serious risk keywords
+
+💬 (Optional) Direct chat support for students
+
+🏛️ Admin
+
+📊 Analytics Dashboard → anonymized usage data & trends
+
+📈 Trend Reports → identify common student issues (stress, anxiety, etc.)
+
+👥 Manage Counsellors → workload tracking
+
+📂 Export Reports → PDF/Excel for policy planning
+
+🛠 Tech Stack
+
+Frontend: React, Tailwind CSS, ShadCN/UI, React Router
+
+AI Chatbox: Mock AI (extendable with OpenAI API / custom ML models)
+
+State & Storage: LocalStorage (prototype), can extend to DB later
+
+Charts: Recharts for analytics
+
+Deployment: Vercel / Netlify
+
+📌 Why This Project?
+
+This project addresses the rising issue of student stress, anxiety, and lack of access to proper guidance in colleges. It provides:
+
+A safe & confidential platform for students.
+
+A centralized system for counsellors to track appointments & resources.
+
+An analytics tool for admins to make data-driven policies.
